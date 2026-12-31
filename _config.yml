@@ -1,0 +1,8 @@
+title: Project Journal
+description: Experiments, results, trade-offs, and lessons learned.
+
+url: "https://aksharabharath.github.io"
+baseurl: "/project-journal"
+
+theme: minima
+permalink: /posts/:title/
