@@ -35,12 +35,14 @@ To see the full picture, we use a **Confusion Matrix**—a simple 2×2 scorecard
 Here is how my two models scored on the 402 test scans:
 
 ### Logistic Regression Scorecard
+
 | | Guessed **`no_tumor`** | Guessed **`tumor`** |
 | :--- | :---: | :---: |
 | **Actually `no_tumor` (107)** | **107** *(Correct!)* | **0** *(False Alarm)* |
 | **Actually `tumor` (295)** | **122** *(Missed Tumor!)* | **173** *(Correct!)* |
 
 ### CNN Scorecard
+
 | | Guessed **`no_tumor`** | Guessed **`tumor`** |
 | :--- | :---: | :---: |
 | **Actually `no_tumor` (107)** | **12** *(Correct!)* | **95** *(False Alarm)* |
